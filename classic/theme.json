@@ -1,0 +1,108 @@
+{
+    "name": "classic",
+    "title": {
+        "id": "Klasik Akademik",
+        "en": "Classic Academic",
+        "ar": "الأكاديمي الكلاسيكي"
+    },
+    "description": {
+        "id": "Tampilan akademik formal: biru tua dan emas, judul serif, bar utilitas atas, pengumuman bertanggal, breadcrumb dan sidebar di halaman dalam.",
+        "en": "A formal academic look: deep navy and gold, serif headings, top utility bar, dated announcements, breadcrumbs and a sidebar on inner pages.",
+        "ar": "مظهر أكاديمي رسمي: أزرق داكن وذهبي، عناوين بخط مذيّل، شريط علوي، إعلانات مؤرخة، ومسار تنقل وشريط جانبي في الصفحات الداخلية."
+    },
+    "version": "2.1.0",
+    "app": "app-siakad-kampus",
+    "requires": {
+        "core": "*"
+    },
+    "author": "Digitalku",
+    "rtl": true,
+    "pages": [
+        "home",
+        "news",
+        "news-detail",
+        "page",
+        "contact",
+        "pmb",
+        "pmb-status"
+    ],
+    "layouts": [
+        "default",
+        "landing"
+    ],
+    "options": {
+        "hero_title": {
+            "type": "text",
+            "label": {
+                "id": "Judul hero",
+                "en": "Hero title",
+                "ar": "عنوان الواجهة"
+            },
+            "help": {
+                "id": "Kosongkan untuk memakai nama institusi.",
+                "en": "Leave empty to use the institution name.",
+                "ar": "اتركه فارغًا لاستخدام اسم المؤسسة."
+            }
+        },
+        "hero_tagline": {
+            "type": "textarea",
+            "label": {
+                "id": "Slogan hero",
+                "en": "Hero tagline",
+                "ar": "شعار الواجهة"
+            },
+            "help": {
+                "id": "Kalimat resmi di bawah nama institusi. Kosongkan untuk teks bawaan.",
+                "en": "Formal line under the institution name. Leave empty for the default text.",
+                "ar": "عبارة رسمية تحت اسم المؤسسة. اتركه فارغًا للنص الافتراضي."
+            }
+        },
+        "hero_style": {
+            "type": "select",
+            "label": {
+                "id": "Gaya hero",
+                "en": "Hero style",
+                "ar": "نمط الواجهة"
+            },
+            "options": {
+                "gradient": {
+                    "id": "Biru tua (warna brand)",
+                    "en": "Deep navy (brand colour)",
+                    "ar": "أزرق داكن (لون العلامة)"
+                },
+                "plain": {
+                    "id": "Terang (kertas)",
+                    "en": "Light (paper)",
+                    "ar": "فاتح (ورقي)"
+                }
+            },
+            "default": "gradient"
+        },
+        "show_figures": {
+            "type": "toggle",
+            "label": {
+                "id": "Tampilkan angka kampus",
+                "en": "Show campus figures",
+                "ar": "إظهار أرقام الجامعة"
+            },
+            "default": true
+        },
+        "show_announcement_bar": {
+            "type": "toggle",
+            "label": {
+                "id": "Tampilkan bar pengumuman",
+                "en": "Show announcement bar",
+                "ar": "إظهار شريط الإعلانات"
+            },
+            "default": false
+        },
+        "announcement": {
+            "type": "text",
+            "label": {
+                "id": "Teks pengumuman",
+                "en": "Announcement text",
+                "ar": "نص الإعلان"
+            }
+        }
+    }
+}
